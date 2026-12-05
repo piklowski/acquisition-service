@@ -25,7 +25,7 @@ async function fetchKunna(timeStart, timeEnd) {
     const KUNNA_URL =
         process.env.KUNNA_URL ||
         "https://api.kunna.io/openapi/measurements/query/data/aggregation";
-    const TOKEN = process.env.KUNNA_TOKEN;
+    const TOKEN = process.env.TOKEN;
     const ALIAS = process.env.KUNNA_ALIAS || "6339566";
 
     const headers = {
